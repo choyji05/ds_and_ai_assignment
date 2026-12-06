@@ -27,6 +27,9 @@ python app.py        # 서비스 실행
 Kaggle "Medical Cost Personal Datasets" (`insurance.csv`, 1,338행: age, sex, bmi, children, smoker, region, charges).
 다운로드 후 `data/insurance.csv`에 두세요. 
 
+- 출처: Miri Choi, [Medical Cost Personal Datasets](https://www.kaggle.com/datasets/mirichoi0218/insurance), Kaggle (원 출처: Brett Lantz, *Machine Learning with R*, Packt Publishing)
+- 라이선스: 이 레포의 `data/insurance.csv`는 위 데이터를 그대로 담고 있으며, 원본과 같이 [Open Database License (ODbL) v1.0](https://opendatacommons.org/licenses/odbl/1-0/)을 따르고 개별 내용은 [Database Contents License (DbCL) v1.0](https://opendatacommons.org/licenses/dbcl/1-0/)을 따릅니다.
+
 ## 기능별 커밋 순서 (예시)
 
 각 단계마다 `git add` -> `git commit` -> `git push` 합니다. 기능 파일이 없어도 `app.py`는 동작하도록 만들어서 단계마다 실행 가능합니다.
