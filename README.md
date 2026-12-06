@@ -25,7 +25,7 @@ python app.py        # 서비스 실행
 ## 데이터 출처
 
 Kaggle "Medical Cost Personal Datasets" (`insurance.csv`, 1,338행: age, sex, bmi, children, smoker, region, charges).
-다운로드 후 `data/insurance.csv`에 두세요. (제공처와 라이선스는 직접 확인해서 보고서에 적으세요.)
+다운로드 후 `data/insurance.csv`에 두세요. 
 
 ## 기능별 커밋 순서 (예시)
 
